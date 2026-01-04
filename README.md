@@ -32,6 +32,16 @@ console.log(diagnostics);
 const html = renderCATL(src);
 ```
 
+## demo
+
+| Source | Result |
+|---|---|
+| `3x332x:"Nice Gmin7!"` | <img width="263" height="407" alt="image" src="https://github.com/user-attachments/assets/c624da47-36a3-4a25-b525-0a5b021a355f" /> |
+| `{eBGDAE} 0A 0D \| 5e 7B \| 3e+0D:"ok"` | <img width="273" height="239" alt="image" src="https://github.com/user-attachments/assets/83432545-27aa-4040-9f25-912442b71369" /> |
+| `{aECg} 0g:"my" 0C:"dog" 0E:"has" 0a:"fleas"` | <img width="234" height="157" alt="image" src="https://github.com/user-attachments/assets/5ab51a7a-9599-4c62-87a8-5e7aa06b318c" /> |
+
+
+
 ## Defaults
 
 -   Event renderer defaults to **fret numbers inside** circles.
